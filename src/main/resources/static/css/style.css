@@ -1,0 +1,174 @@
+/* ================= GLOBAL RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ================= PAGE BACKGROUND ================= */
+body {
+    background: #f4f6f8;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ================= CONTAINER ================= */
+.container {
+    background: #ffffff;
+    width: 420px;
+    padding: 25px 30px;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* ================= HEADING ================= */
+.container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* ================= FORM ELEMENTS ================= */
+form label {
+    display: block;
+    margin-bottom: 6px;
+    margin-top: 14px;
+    font-weight: 600;
+    color: #444;
+}
+
+form input {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    transition: 0.3s ease;
+}
+
+form input:focus {
+    outline: none;
+    border-color: #007bff;
+}
+
+/* ================= BUTTONS ================= */
+button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 10px;
+    background: #007bff;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+/* ================= BACK LINK ================= */
+.back-btn {
+    display: block;
+    margin-top: 15px;
+    text-align: center;
+    text-decoration: none;
+    color: #007bff;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.back-btn:hover {
+    text-decoration: underline;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 480px) {
+    .container {
+        width: 90%;
+    }
+}
+
+/* ===== Messages ===== */
+.msg {
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.success {
+    background: #e6fffa;
+    color: #065f46;
+    border: 1px solid #34d399;
+}
+
+.error {
+    background: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #f87171;
+}
+/* ===== Seat Layout ===== */
+.seat-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 seats per row, adjust as needed */
+    gap: 15px;
+    justify-items: center;
+    margin-bottom: 20px;
+}
+
+/* ================= SEAT BUTTON ================= */
+.seat {
+    width: 60px;
+    height: 60px;
+    font-weight: bold;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Available seats (green) */
+.seat.available {
+    background-color: #4CAF50;
+    color: #fff;
+    text-decoration: none; /* Remove underline from links */
+}
+
+/* Hover effect */
+.seat.available:hover {
+    background-color: #45a049;
+}
+
+/* Booked seats (red) */
+.seat.booked {
+    background-color: #f44336;
+    color: #fff;
+    cursor: not-allowed;
+}
+
+/* Back button */
+.back-btn {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #007BFF;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-align: center;
+    transition: background-color 0.2s ease;
+}
+
+.back-btn:hover {
+    background-color: #0056b3;
+}
